@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node --no-warnings server.js)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

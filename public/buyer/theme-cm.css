@@ -1,0 +1,125 @@
+/* ============================================================
+   Splink CM theme override — Buyer platform
+   Loaded after the buyer's own styles.css; remaps tokens to match
+   the Category Manager portal (green accent, Geist, white sidebar).
+   ============================================================ */
+
+/* Geist font */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap");
+
+:root {
+  --accent: #16A34A;
+  --accent-ink: #ffffff;
+  --accent-wash: #ECFDF3;
+  --accent-line: #A6F4C5;
+
+  --bg: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-2: #FAFAFA;
+  --ink: #111827;
+  --ink-2: #4B5563;
+  --muted: #6B7280;
+  --faint: #9CA3AF;
+  --line: #E7E7E7;
+  --line-2: #EFEFEF;
+
+  --good: #15803D;
+  --good-wash: #ECFDF3;
+
+  --font-ui: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Body */
+body { background: var(--bg); color: var(--ink); font-family: var(--font-ui); }
+
+/* ---------- White sidebar (was dark) ---------- */
+.sidebar {
+  background: #FFFFFF;
+  color: var(--ink-2);
+  border-right: 1px solid var(--line);
+}
+.brand-name { color: var(--ink); }
+.brand-sub { color: var(--muted); }
+.brand-mark {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: none;
+}
+
+.nav-label { color: var(--faint); }
+.nav-item { color: var(--ink-2); }
+.nav-item:hover { background: #F4F4F5; color: var(--ink); }
+.nav-item.active { background: #F4F4F5; color: var(--ink); }
+.nav-item.active::after {
+  content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px;
+  background: var(--accent); border-radius: 1px;
+}
+.nav-item { position: relative; }
+
+.sidebar-foot { border-top-color: var(--line); }
+.user-chip:hover { background: var(--surface-2); }
+.user-name { color: var(--ink); }
+.user-role { color: var(--muted); }
+.avatar {
+  background: var(--accent-wash);
+  color: var(--good);
+  border: 1px solid var(--accent-line);
+  font-weight: 700;
+}
+
+/* ---------- Topbar ---------- */
+.topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+.page-title { color: var(--ink); }
+.page-date { color: var(--muted); }
+
+.search {
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.search:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-wash);
+}
+
+.wh-select { background: var(--surface); border-color: var(--line); color: var(--ink-2); }
+.wh-select:hover { background: var(--surface-2); }
+.wh-dot { background: var(--accent); }
+
+.icon-btn { background: var(--surface); border-color: var(--line); color: var(--ink-2); }
+.icon-btn:hover { background: var(--surface-2); }
+
+/* ---------- Buttons ---------- */
+.btn { font-family: var(--font-ui); }
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.btn-primary:hover { background: #15803D; border-color: #15803D; filter: none; }
+
+/* ---------- Pills ---------- */
+.pill-info { background: var(--accent-wash); color: var(--good); }
+.pill-good { background: var(--accent-wash); color: var(--good); }
+
+/* checkbox */
+.chk.on { background: var(--accent); border-color: var(--accent); }
+
+/* heat — keep semantic, just tighten "good" to match */
+.heat-ok { background: var(--accent-wash); color: var(--good); box-shadow: inset 0 0 0 1px var(--accent-line); }
+
+/* Trend bars in accent */
+.trend i { background: var(--accent); }
+
+/* Conf bar */
+.conf .bar i { background: var(--accent); }
+
+/* Card / rails */
+.rail-info { background: var(--accent); }
+.rail-good { background: var(--accent); }
+
+/* Misc inputs */
+::selection { background: var(--accent-wash); }
+
+/* Drawer scrim */
+.scrim { background: rgba(15, 23, 42, 0.35); backdrop-filter: none; -webkit-backdrop-filter: none; }

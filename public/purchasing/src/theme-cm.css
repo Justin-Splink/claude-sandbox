@@ -1,0 +1,88 @@
+/* ============================================================
+   Splink CM theme override — Purchasing platform
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap");
+
+:root {
+  --bg: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-2: #FAFAFA;
+  --surface-hover: #F4F4F5;
+
+  --border: #E7E7E7;
+  --border-strong: #D4D4D4;
+
+  --ink: #111827;
+  --ink-2: #4B5563;
+  --muted: #6B7280;
+  --muted-2: #9CA3AF;
+
+  --accent: #16A34A;
+  --accent-soft: #ECFDF3;
+  --accent-ink: #15803D;
+
+  --emerald: #16A34A;
+  --emerald-soft: #ECFDF3;
+  --emerald-ink: #15803D;
+
+  --warm: #F59E0B;
+  --warm-soft: #FEFCE8;
+  --warm-ink: #B45309;
+
+  --rust: #EF4444;
+  --rust-soft: #FEF2F2;
+  --rust-ink: #DC2626;
+
+  --violet: #8B5CF6;
+  --violet-soft: #F5F3FF;
+  --violet-ink: #6D28D9;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0 12px 28px rgba(16, 24, 40, 0.10);
+
+  --sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --rad-sm: 6px;
+  --rad: 8px;
+  --rad-lg: 12px;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--ink);
+  font-feature-settings: normal;
+}
+
+.sidebar { background: #FFFFFF; }
+.brand-mark { background: var(--accent); color: #fff; font-family: var(--sans); }
+.brand-name { color: var(--accent-ink); font-weight: 700; }
+.brand-sub { color: var(--muted); font-family: var(--mono); }
+
+.sidebar-section-label { font-family: var(--mono); color: var(--muted-2); }
+
+.nav-item.active { background: #F4F4F5; color: var(--ink); font-weight: 600; }
+.nav-item.active::before { background: var(--accent); }
+.nav-item.active .nav-icon { color: var(--accent); }
+.nav-item .count.warm { background: var(--warm-soft); color: var(--warm-ink); }
+
+.avatar { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
+
+.topbar { background: var(--surface); border-bottom: 1px solid var(--border); }
+.crumbs { font-family: var(--mono); }
+.topbar-search { border-radius: var(--rad); }
+
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #15803D; border-color: #15803D; }
+.btn-success { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-success:hover { background: #15803D; border-color: #15803D; }
+
+.pill-cold { background: var(--accent-soft); color: var(--accent-ink); }
+.pill-green { background: var(--accent-soft); color: var(--accent-ink); }
+
+.tab.active { border-bottom-color: var(--accent); color: var(--ink); }
+
+::selection { background: var(--accent-soft); }
